@@ -1,0 +1,12 @@
+{
+    "name": "cafe/absensi-cafe",
+    "description": "Sistem Absensi Karyawan Cafe dengan Selfie dan Export PDF Dompdf",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.0"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

@@ -1,0 +1,32 @@
+/vendor/
+/uploads/selfie/*
+!/uploads/selfie/.gitkeep
+/uploads/izin/*
+!/uploads/izin/.gitkeep
+/config/koneksi.local.php
+*.docx
+*.pdf
+~$*
+
+# Gambar diagram/flowchart (root proyek)
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.svg
+/*.webp
+
+# Arsip / file kompresi
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+
+# Dokumentasi
+README.md
+.DS_Store
+Thumbs.db
